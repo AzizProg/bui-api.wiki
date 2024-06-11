@@ -93,9 +93,10 @@ Aller dans votre navigateur et tapez : **localhost:3001/api-docs**
 NB: Ceci marche uniquement si vous n'avez pas changé ou que le port ne soit pas occupé par un autre service
 
 Vous pouvez trouvez également la collection pour les tests d'api sur Postman a la racine du projet au nom: [Bui-test.postman_collection.json](https://github.com/AzizProg/bui-api/blob/main/Bui-test.postman_collection.json)
-![Bui-Api swagger documentation](![Capture d'écran 2024-06-11 151331](https://github.com/AzizProg/bui-api/assets/112016586/3150b873-c581-41e4-8fad-46a4fe407717))
 
-![]([Capture d'écran 2024-06-11 151331](https://github.com/AzizProg/bui-api/assets/112016586/3150b873-c581-41e4-8fad-46a4fe407717))
+((https://github.com/AzizProg/bui-api/assets/112016586/3150b873-c581-41e4-8fad-46a4fe407717))
+
+((https://github.com/AzizProg/bui-api/assets/112016586/3150b873-c581-41e4-8fad-46a4fe407717))
 
 ### Etape 3:Visualiser la base de donnée avec Prisma Studio(Facultative)
 Vous pouvez voir les modifications et autres dans la base de donnée en exécutant Prisma studio dans la console de votre IDE :
