@@ -1,0 +1,1 @@
+# Ce fut un plaisir pour moi de réaliser ce test pour BUICORPORATION, car cela m'a permis d'explorer des domaines que je n'avais pas l'habitude de toucher.
